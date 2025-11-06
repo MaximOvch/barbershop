@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.hero {
+    background-image: url(Sliderimg.png);
+    height: 100vh;
+    background-size: cover;
+}
+
+header {
+    padding: 52px 40px;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+:link, :visited {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: orange;
+}
+
+nav+a {
+    margin-left: auto ;
+    margin-right: 40px;
+}
+
+button {
+    border: 1px solid orange;  
+    color: white; 
+    background: none;
+    color: inherit;
+    border-radius: 99px;
+    width: 160px;
+    height: 40px;
+    text-transform: uppercase;
+    font-size: inherit;
+}
+
+.content {
+    position: absolute;
+    top: 55vh;
+    left: 12vw;
+    color: white;
+}
+
+h1 {
+    font-size: 72px;
+    margin: 0;
+}
+
+p {
+    color: #9DA48D;
+}
+
+
